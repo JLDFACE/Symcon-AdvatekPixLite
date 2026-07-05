@@ -1,0 +1,1518 @@
+{
+  "resp": "constantRead",
+  "id": 1,
+  "result": {
+    "constant": {
+      "ver": {
+        "fw": "3.11.1",
+        "boot": "1.0.3",
+        "hw": "1.1"
+      },
+      "dev": {
+        "prodName": "PixLite E4-S Mk3",
+        "prodCode": 4,
+        "prodFamily": 1349089331,
+        "prodFamilyName": "PixLite Mk3",
+        "oem": 0,
+        "fwCheckBit": 0,
+        "pixPorts": 4,
+        "auxPorts": 1,
+        "pwrOut": false,
+        "pwrBanksIn": 0,
+        "pwrPixVolts": false,
+        "maxPixs": 1020,
+        "maxPixUnis": 24,
+        "ethPorts": 1,
+        "factIpAddr": "192.168.0.50",
+        "macAddr": "E0B6F5E0AB4D"
+      },
+      "pixTypes": [
+        {
+          "pixType": "APA102/APA102C",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": false,
+          "canDither": true,
+          "freqMin": 100,
+          "freqMax": 2500,
+          "freqStep": 100,
+          "curSclGbl": 31,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "APA104",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "APA105",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "APA109",
+          "colorTypes": [
+            "RGBW"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "Adafruit Pixie",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 115,
+          "freqMax": 115,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "Brightek VF1212VGBCHN1",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 16,
+          "canExpand": true,
+          "canDither": false,
+          "freqMin": 1000,
+          "freqMax": 1300,
+          "freqStep": 100,
+          "curSclGbl": 0,
+          "curSclCol": 31,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "CS8812",
+          "colorTypes": [
+            "RGB",
+            "RGBW"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "DM412",
+          "colorTypes": [
+            "RGB",
+            "RGBW"
+          ],
+          "bitRes": 16,
+          "canExpand": false,
+          "canDither": false,
+          "freqMin": 500,
+          "freqMax": 2500,
+          "freqStep": 100,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "DMX512",
+          "colorTypes": [
+            "RGB",
+            "RGBW"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 100,
+          "freqMax": 2500,
+          "freqStep": 50,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "DMX512-D",
+          "colorTypes": [
+            "RGB",
+            "RGBW"
+          ],
+          "bitRes": 8,
+          "canExpand": false,
+          "canDither": true,
+          "freqMin": 100,
+          "freqMax": 2500,
+          "freqStep": 50,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 510,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "ENTTEC SPXL",
+          "colorTypes": [
+            "RGB",
+            "RGBW"
+          ],
+          "bitRes": 16,
+          "canExpand": true,
+          "canDither": false,
+          "freqMin": 833,
+          "freqMax": 833,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "FW1906",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "GS8206",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 400,
+          "freqMax": 1000,
+          "freqStep": 100,
+          "curSclGbl": 3,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "GS8208",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 400,
+          "freqMax": 1000,
+          "freqStep": 100,
+          "curSclGbl": 3,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "GS8303",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 16,
+          "canExpand": true,
+          "canDither": false,
+          "freqMin": 200,
+          "freqMax": 1200,
+          "freqStep": 100,
+          "curSclGbl": 0,
+          "curSclCol": 15,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "GS8304",
+          "colorTypes": [
+            "RGBW"
+          ],
+          "bitRes": 16,
+          "canExpand": true,
+          "canDither": false,
+          "freqMin": 200,
+          "freqMax": 1200,
+          "freqStep": 100,
+          "curSclGbl": 0,
+          "curSclCol": 15,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "HC1816",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "HD107S",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": false,
+          "canDither": true,
+          "freqMin": 100,
+          "freqMax": 2500,
+          "freqStep": 100,
+          "curSclGbl": 31,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "HD108",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 16,
+          "canExpand": false,
+          "canDither": false,
+          "freqMin": 100,
+          "freqMax": 2500,
+          "freqStep": 100,
+          "curSclGbl": 0,
+          "curSclCol": 31,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "ICND2110",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 16,
+          "canExpand": false,
+          "canDither": false,
+          "freqMin": 100,
+          "freqMax": 2500,
+          "freqStep": 100,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "INK1003",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "LB1908",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": false,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "LPD6803",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 5,
+          "canExpand": false,
+          "canDither": false,
+          "freqMin": 100,
+          "freqMax": 2500,
+          "freqStep": 100,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "LPD8803",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 7,
+          "canExpand": false,
+          "canDither": true,
+          "freqMin": 100,
+          "freqMax": 2000,
+          "freqStep": 100,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "LPD8806",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 7,
+          "canExpand": false,
+          "canDither": true,
+          "freqMin": 100,
+          "freqMax": 2000,
+          "freqStep": 100,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "MBI6020",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 10,
+          "canExpand": false,
+          "canDither": false,
+          "freqMin": 200,
+          "freqMax": 2500,
+          "freqStep": 100,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "MBI6023",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 10,
+          "canExpand": false,
+          "canDither": false,
+          "freqMin": 200,
+          "freqMax": 2500,
+          "freqStep": 100,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "MY9221",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 16,
+          "canExpand": false,
+          "canDither": false,
+          "freqMin": 200,
+          "freqMax": 2500,
+          "freqStep": 100,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "MY9231",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 16,
+          "canExpand": false,
+          "canDither": false,
+          "freqMin": 300,
+          "freqMax": 2500,
+          "freqStep": 100,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "MY9291",
+          "colorTypes": [
+            "RGB",
+            "RGBW"
+          ],
+          "bitRes": 16,
+          "canExpand": false,
+          "canDither": false,
+          "freqMin": 300,
+          "freqMax": 2500,
+          "freqStep": 100,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "NS108E",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 16,
+          "canExpand": false,
+          "canDither": false,
+          "freqMin": 100,
+          "freqMax": 2500,
+          "freqStep": 100,
+          "curSclGbl": 0,
+          "curSclCol": 31,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "P9412",
+          "colorTypes": [
+            "RGBW"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "P943",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": false,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 510,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "P9813",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": false,
+          "canDither": true,
+          "freqMin": 100,
+          "freqMax": 2500,
+          "freqStep": 100,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "P9883",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": false,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 510,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "QED3001",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 12,
+          "canExpand": true,
+          "canDither": false,
+          "freqMin": 500,
+          "freqMax": 1000,
+          "freqStep": 100,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "SK6805",
+          "colorTypes": [
+            "RGB",
+            "RGBW"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "SK6812",
+          "colorTypes": [
+            "RGB",
+            "RGBW"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "SK6813",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "SK6818",
+          "colorTypes": [
+            "RGBW"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "SK6822",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": false,
+          "canDither": true,
+          "freqMin": 500,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 510,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "SK6851",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "SK9822",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": false,
+          "canDither": true,
+          "freqMin": 100,
+          "freqMax": 2500,
+          "freqStep": 100,
+          "curSclGbl": 31,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "SM16703",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "SM16704",
+          "colorTypes": [
+            "RGBW"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "SM16712",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "SM16714",
+          "colorTypes": [
+            "RGBW"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 31,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "SM16716",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": false,
+          "canDither": true,
+          "freqMin": 100,
+          "freqMax": 2500,
+          "freqStep": 100,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "SM16803",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 833,
+          "freqMax": 833,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 15,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "SM16804",
+          "colorTypes": [
+            "RGBW"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 833,
+          "freqMax": 833,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 15,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "SM16824",
+          "colorTypes": [
+            "RGBW"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 833,
+          "freqMax": 833,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 15,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "SM8606",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 15,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "TLS3001",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 12,
+          "canExpand": true,
+          "canDither": false,
+          "freqMin": 500,
+          "freqMax": 1000,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "TM1803",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 490,
+          "freqMax": 980,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "TM1804",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 400,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "TM1809",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 555,
+          "freqMax": 1110,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "TM1814",
+          "colorTypes": [
+            "RGBW"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 500,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 63,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "TM1824",
+          "colorTypes": [
+            "RGBW"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 400,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "TM1829",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 31,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "TM1903",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 400,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "TM1914",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 400,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "TM1934",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "TX1818",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "UCS1903",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 400,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "UCS1904",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 400,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "UCS2603",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 15,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "UCS2903",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "UCS2904",
+          "colorTypes": [
+            "RGBW"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "UCS2912",
+          "colorTypes": [
+            "RGB",
+            "RGBW"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "UCS5603",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 12,
+          "canExpand": true,
+          "canDither": false,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 15,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "UCS7604",
+          "colorTypes": [
+            "RGB",
+            "RGBW"
+          ],
+          "bitRes": 16,
+          "canExpand": true,
+          "canDither": false,
+          "freqMin": 800,
+          "freqMax": 1600,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 15,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "UCS7804",
+          "colorTypes": [
+            "RGB",
+            "RGBW"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 660,
+          "freqMax": 660,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 63,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "UCS8603",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 16,
+          "canExpand": true,
+          "canDither": false,
+          "freqMin": 800,
+          "freqMax": 1600,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 15,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "UCS8903",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 16,
+          "canExpand": true,
+          "canDither": false,
+          "freqMin": 833,
+          "freqMax": 833,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "UCS8904",
+          "colorTypes": [
+            "RGBW"
+          ],
+          "bitRes": 16,
+          "canExpand": true,
+          "canDither": false,
+          "freqMin": 833,
+          "freqMax": 833,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "UCS9812",
+          "colorTypes": [
+            "RGB",
+            "RGBW"
+          ],
+          "bitRes": 16,
+          "canExpand": true,
+          "canDither": false,
+          "freqMin": 1100,
+          "freqMax": 1100,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 15,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "WS2801",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": false,
+          "canDither": true,
+          "freqMin": 100,
+          "freqMax": 2500,
+          "freqStep": 100,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 0
+        },
+        {
+          "pixType": "WS2808",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "WS2811",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 400,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "WS2811 V1.4",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "WS2812",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "WS2812B",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "WS2813",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "WS2814",
+          "colorTypes": [
+            "RGBW"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "WS2815",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "WS2815B",
+          "colorTypes": [
+            "RGB",
+            "RGBW"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "WS2816A",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 16,
+          "canExpand": true,
+          "canDither": false,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 31,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "WS2816B/C",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 16,
+          "canExpand": true,
+          "canDither": false,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "WS2818",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "WS2818A",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "WS2818B",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        },
+        {
+          "pixType": "WS2851",
+          "colorTypes": [
+            "RGB"
+          ],
+          "bitRes": 8,
+          "canExpand": true,
+          "canDither": true,
+          "freqMin": 800,
+          "freqMax": 800,
+          "freqStep": 0,
+          "curSclGbl": 0,
+          "curSclCol": 0,
+          "pixMax": 1020,
+          "pixMaxExp": 510
+        }
+      ]
+    }
+  }
+}

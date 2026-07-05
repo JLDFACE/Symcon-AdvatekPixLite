@@ -1,0 +1,75 @@
+{
+  "elements": [
+    {
+      "type": "ValidationTextBox",
+      "name": "Host",
+      "caption": "IP-Adresse / Hostname",
+      "validate": "^[A-Za-z0-9_.-]+$"
+    },
+    {
+      "type": "PasswordTextBox",
+      "name": "Password",
+      "caption": "Admin-Passwort (nur falls am Gerät gesetzt)"
+    },
+    {
+      "type": "NumberSpinner",
+      "name": "PollInterval",
+      "caption": "Abfrageintervall (Sekunden, 0 = aus)",
+      "minimum": 0,
+      "maximum": 3600,
+      "suffix": "s"
+    }
+  ],
+  "actions": [
+    {
+      "type": "RowLayout",
+      "items": [
+        {
+          "type": "Button",
+          "caption": "Jetzt abfragen",
+          "onClick": "ADVPX_Poll($id);"
+        },
+        {
+          "type": "Button",
+          "caption": "Geräteinfo aktualisieren",
+          "onClick": "ADVPX_RequestInfo($id);"
+        },
+        {
+          "type": "Button",
+          "caption": "Identify (10 s)",
+          "onClick": "ADVPX_Identify($id, 10);"
+        },
+        {
+          "type": "Button",
+          "caption": "Identify stoppen",
+          "onClick": "ADVPX_StopIdentify($id);"
+        }
+      ]
+    },
+    {
+      "type": "TestCenter",
+      "name": "RawRequest",
+      "caption": "Roh-Request an die WS-API (Debug)",
+      "onClick": "echo ADVPX_SendRawRequest($id, $RawRequest);",
+      "items": [
+        {
+          "type": "Select",
+          "name": "RawRequest",
+          "caption": "Request-Typ",
+          "options": [
+            { "caption": "statisticRead", "value": "statisticRead" },
+            { "caption": "statusRead", "value": "statusRead" },
+            { "caption": "constantRead", "value": "constantRead" },
+            { "caption": "configRead", "value": "configRead" }
+          ]
+        }
+      ]
+    }
+  ],
+  "status": [
+    { "code": 102, "icon": "active",   "caption": "Aktiv" },
+    { "code": 104, "icon": "inactive", "caption": "Inaktiv" },
+    { "code": 200, "icon": "error",    "caption": "Keine IP-Adresse konfiguriert" },
+    { "code": 201, "icon": "error",    "caption": "Gerät nicht erreichbar" }
+  ]
+}

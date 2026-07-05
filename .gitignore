@@ -1,0 +1,6 @@
+.DS_Store
+*.log
+
+# Proprietäres Web-UI-Bundle des Geräts – nicht mit veröffentlichen.
+# Die relevanten JSON-Captures bleiben als API-Referenz erhalten.
+captures/index.html

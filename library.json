@@ -1,0 +1,12 @@
+{
+  "id": "{554ED2FE-DC04-4983-B027-D55E3814F859}",
+  "author": "FACE GmbH",
+  "name": "Advatek PixLite Mk3",
+  "url": "https://github.com/JLDFACE/Symcon-AdvatekPixLite",
+  "compatibility": {
+    "version": "7.0"
+  },
+  "version": "1.0",
+  "build": 1,
+  "date": 20260705
+}

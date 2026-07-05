@@ -1,0 +1,165 @@
+{
+  "resp": "statisticRead",
+  "id": 3,
+  "result": {
+    "statistic": {
+      "net": {
+        "ipAddr": "192.168.2.117",
+        "netmask": "255.255.255.0",
+        "gateway": "192.168.2.1"
+      },
+      "dev": {
+        "bankVolt": [],
+        "temp": {
+          "current": 41,
+          "min": 38,
+          "max": 42
+        },
+        "cpu": 0
+      },
+      "pixPwrOuts": null,
+      "pixData": {
+        "outFrmRate": 1,
+        "inFrmRate": 0,
+        "recFrmRate": 0,
+        "syncAddr": 0,
+        "forceSync": false,
+        "extSync": false,
+        "overrun": 893,
+        "overrunDrop": 48,
+        "liveIntFr": 0,
+        "liveIntAv": false,
+        "inPartial": 949159
+      },
+      "auxData": {
+        "outFrmRate": [
+          0
+        ],
+        "inFrmRate": [
+          0
+        ],
+        "recFrmRate": [
+          0
+        ],
+        "syncAddr": [
+          0
+        ],
+        "forceSync": [
+          false
+        ],
+        "extSync": [
+          false
+        ],
+        "overrun": [
+          0
+        ],
+        "overrunDrop": [
+          0
+        ],
+        "timedOut": [
+          false
+        ],
+        "liveIntFr": [
+          0
+        ],
+        "liveIntAv": [
+          false
+        ]
+      },
+      "eth": {
+        "extp": {
+          "linkUp": [
+            true
+          ],
+          "linkSpeed": [
+            100
+          ],
+          "linkFullDup": [
+            true
+          ],
+          "inUcast": null,
+          "inMcast": null,
+          "inBcast": null,
+          "inDisc": null,
+          "inFilt": null,
+          "outUcast": null,
+          "outMcast": null,
+          "outBcast": null
+        },
+        "intp": {
+          "inUcast": 945765089,
+          "inMcast": 33108,
+          "inBcast": 114118172,
+          "inGood": 1059916371,
+          "outUcast": 204716,
+          "outMcast": 16556,
+          "outBcast": 187,
+          "outGood": 221459
+        }
+      },
+      "ethProt": {
+        "inGoodOther": 113275853,
+        "inBadOther": 1024,
+        "sACN": {
+          "inGoodOther": 0,
+          "inBadOther": 0,
+          "inFilt": null
+        },
+        "artNet": {
+          "inGoodOther": 113275853,
+          "inBadOther": 1024,
+          "inFilt": null
+        },
+        "inUni": {
+          "sACN": null,
+          "artNet": {
+            "uniNum": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "timedOut": [
+              true,
+              true,
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            "inGood": [
+              135267452,
+              135503811,
+              135144573,
+              135134386,
+              134764538,
+              134763830,
+              134976993
+            ],
+            "inBadSeq": [
+              930,
+              1538,
+              355,
+              410,
+              43,
+              43,
+              43
+            ]
+          }
+        }
+      },
+      "trig": {
+        "fr": [],
+        "av": []
+      },
+      "diag": {
+        "errCnt": 0,
+        "err": ""
+      }
+    }
+  }
+}

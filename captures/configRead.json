@@ -1,0 +1,283 @@
+{
+  "resp": "configRead",
+  "id": 2,
+  "result": {
+    "saved": true,
+    "config": {
+      "net": {
+        "ipMode": "DHCP/AutoIP",
+        "staticIpAddr": "0.0.0.0",
+        "staticNetmask": "0.0.0.0",
+        "staticGateway": "0.0.0.0"
+      },
+      "dev": {
+        "nickname": "Keller Server",
+        "indsEn": true,
+        "user": [
+          {
+            "typ": "oper",
+            "en": true
+          }
+        ]
+      },
+      "operIf": {
+        "layout": "{'v':1,'config':[['int','pb','mode'],['scns','pls'],['pal','pic']]}",
+        "logo": "",
+        "pal": [
+          [
+            255,
+            0,
+            0,
+            0
+          ],
+          [
+            255,
+            128,
+            0,
+            0
+          ],
+          [
+            255,
+            255,
+            0,
+            0
+          ],
+          [
+            0,
+            255,
+            0,
+            0
+          ],
+          [
+            0,
+            255,
+            255,
+            0
+          ],
+          [
+            0,
+            0,
+            255,
+            0
+          ],
+          [
+            128,
+            0,
+            255,
+            0
+          ],
+          [
+            255,
+            0,
+            255,
+            0
+          ],
+          [
+            255,
+            255,
+            255,
+            0
+          ],
+          [
+            255,
+            240,
+            200,
+            0
+          ],
+          [
+            235,
+            245,
+            255,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "colorRes": "8Bit",
+        "fadeMs": 0
+      },
+      "pix": {
+        "dataSrc": "Art-Net",
+        "pixType": "UCS2904",
+        "colorType": "RGBW",
+        "freq": 800,
+        "expand": true,
+        "inFormat": "8Bit",
+        "pixsSpanUni": false,
+        "gammaOn": false,
+        "gamma": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "ditherOn": false,
+        "dropFrmOnOvrn": false,
+        "holdLastFrm": false,
+        "liveIntSrc": "",
+        "liveIntUni": 1,
+        "liveIntCh": 1,
+        "pbMode": "Play",
+        "curCtrlGbl": 0,
+        "curCtrlCol": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "pixPort": {
+        "pixCount": [
+          0,
+          222,
+          203,
+          213,
+          19,
+          166,
+          19,
+          24
+        ],
+        "startUni": [
+          1,
+          1,
+          4,
+          2,
+          7,
+          5,
+          7,
+          7
+        ],
+        "startCh": [
+          1,
+          1,
+          205,
+          377,
+          241,
+          505,
+          317,
+          145
+        ],
+        "nullPix": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "zigZag": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "group": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "reverse": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "colorOrder": [
+          "RGBW",
+          "RGBW",
+          "RGBW",
+          "RGBW",
+          "RGBW",
+          "RGBW",
+          "RGBW",
+          "RGBW"
+        ],
+        "intensity": [
+          60,
+          60,
+          70,
+          60,
+          100,
+          60,
+          100,
+          60
+        ],
+        "desc": [
+          "Output 1",
+          "Decke Wohn",
+          "Flur OG",
+          "Decke Ess",
+          "Lampe ls",
+          "Treppe",
+          "Lampe rs",
+          "Handlauf"
+        ]
+      },
+      "auxPort": {
+        "mode": [
+          "Off"
+        ],
+        "dataSrc": [
+          ""
+        ],
+        "uni": [
+          1
+        ],
+        "dropFrmOnOvrn": [
+          false
+        ],
+        "holdLastFrm": [
+          false
+        ],
+        "liveIntSrc": [
+          ""
+        ],
+        "liveIntUni": [
+          0
+        ],
+        "liveIntCh": [
+          0
+        ],
+        "pbMode": [
+          "Play"
+        ],
+        "colorType": [
+          "RGB"
+        ],
+        "inFormat": [
+          "8Bit"
+        ],
+        "colorOrder": [
+          "RGB"
+        ]
+      },
+      "trig": {
+        "src": [],
+        "uniPort": [],
+        "srcDesc": [],
+        "ev": [],
+        "act": [],
+        "desc": []
+      }
+    }
+  }
+}

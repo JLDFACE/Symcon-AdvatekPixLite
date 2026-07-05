@@ -1,0 +1,11 @@
+{
+  "id": "{0513DE43-ECDA-42E2-81AA-D5E2F2A16927}",
+  "name": "Advatek PixLite Mk3",
+  "type": 3,
+  "vendor": "Advatek",
+  "aliases": ["PixLite Mk3", "Advatek PixLite", "PixLite E4-S", "PixLite E16-S", "PixLite T8-S"],
+  "parentRequirements": [],
+  "childRequirements": [],
+  "implemented": [],
+  "prefix": "ADVPX"
+}
