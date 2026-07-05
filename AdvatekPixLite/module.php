@@ -26,7 +26,7 @@ declare(strict_types=1);
  * @version 1.0
  * @see     API-FINDINGS.md
  */
-class AdvatekPixLite extends IPSModule
+class AdvatekPixLiteMk3 extends IPSModule
 {
     // ─── Verbindung ─────────────────────────────────────────────────
     private const HTTP_TIMEOUT   = 4;   // Sekunden (für /ver)
