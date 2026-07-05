@@ -297,17 +297,19 @@ class AdvatekPixLiteMk3 extends IPSModule
         $this->SetValueIfChanged('ProductName', $prodName);
         $this->SetValueIfChanged('FirmwareVersion', $fwVer);
 
-        // apiVer: [{"maj":"v1","min":[0,7]}] → "v1.7"
+        // apiVer: [{"maj":"v1","min":[0,7]}] → Gerät nennt sich selbst "v1.7"
+        // (maj + letzte min-Zahl); dieser String ist zugleich der WS-Pfad.
         $apiStr = '';
         if (isset($result['apiVer'][0])) {
             $a = $result['apiVer'][0];
             $maj = (string)($a['maj'] ?? '');
-            $min = is_array($a['min'] ?? null) ? implode('.', $a['min']) : (string)($a['min'] ?? '');
-            $apiStr = trim($maj . '.' . $min, '.');
-            // WS-Pfad ableiten (maj + erste min-Zahl): v1 + 7 → "v1.7"
-            if (is_array($a['min'] ?? null) && count($a['min']) >= 2) {
-                $path = $maj . '.' . (int)$a['min'][1];
-                $this->WriteAttributeString('ApiPath', $path);
+            if (is_array($a['min'] ?? null) && count($a['min']) > 0) {
+                $apiStr = $maj . '.' . (int)end($a['min']);
+            } else {
+                $apiStr = trim($maj . '.' . (string)($a['min'] ?? ''), '.');
+            }
+            if ($apiStr !== '') {
+                $this->WriteAttributeString('ApiPath', $apiStr);
             }
         }
         $this->SetValueIfChanged('APIVersion', $apiStr);
