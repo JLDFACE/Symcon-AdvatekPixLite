@@ -1,6 +1,7 @@
 .DS_Store
 *.log
 
-# Proprietäres Web-UI-Bundle des Geräts – nicht mit veröffentlichen.
-# Die relevanten JSON-Captures bleiben als API-Referenz erhalten.
-captures/index.html
+# Rohe API-Captures vom Gerät: nur lokale Dev-Referenz, nicht ins verteilte
+# Modul (Symcon scannt Top-Level-Ordner als Module und würde captures/ als
+# ungültiges Modul ohne module.json melden). Kernbeispiele stehen in API-FINDINGS.md.
+captures/
