@@ -47,29 +47,68 @@
       ]
     },
     {
-      "type": "TestCenter",
-      "name": "RawRequest",
+      "type": "ExpansionPanel",
       "caption": "Roh-Request an die WS-API (Debug)",
-      "onClick": "echo ADVPX_SendRawRequest($id, $RawRequest);",
       "items": [
         {
-          "type": "Select",
-          "name": "RawRequest",
-          "caption": "Request-Typ",
-          "options": [
-            { "caption": "statisticRead", "value": "statisticRead" },
-            { "caption": "statusRead", "value": "statusRead" },
-            { "caption": "constantRead", "value": "constantRead" },
-            { "caption": "configRead", "value": "configRead" }
+          "type": "RowLayout",
+          "items": [
+            {
+              "type": "Select",
+              "name": "RawRequest",
+              "caption": "Request-Typ",
+              "options": [
+                {
+                  "caption": "statisticRead",
+                  "value": "statisticRead"
+                },
+                {
+                  "caption": "statusRead",
+                  "value": "statusRead"
+                },
+                {
+                  "caption": "constantRead",
+                  "value": "constantRead"
+                },
+                {
+                  "caption": "configRead",
+                  "value": "configRead"
+                }
+              ]
+            },
+            {
+              "type": "Button",
+              "caption": "Senden",
+              "onClick": "echo ADVPX_SendRawRequest($id, $RawRequest);"
+            }
           ]
         }
       ]
+    },
+    {
+      "type": "TestCenter"
     }
   ],
   "status": [
-    { "code": 102, "icon": "active",   "caption": "Aktiv" },
-    { "code": 104, "icon": "inactive", "caption": "Inaktiv" },
-    { "code": 200, "icon": "error",    "caption": "Keine IP-Adresse konfiguriert" },
-    { "code": 201, "icon": "error",    "caption": "Gerät nicht erreichbar" }
+    {
+      "code": 102,
+      "icon": "active",
+      "caption": "Aktiv"
+    },
+    {
+      "code": 104,
+      "icon": "inactive",
+      "caption": "Inaktiv"
+    },
+    {
+      "code": 200,
+      "icon": "error",
+      "caption": "Keine IP-Adresse konfiguriert"
+    },
+    {
+      "code": 201,
+      "icon": "error",
+      "caption": "Gerät nicht erreichbar"
+    }
   ]
 }
